@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apple Geschenkkarte – Einlösung</title>
+    <title>Apple Gift Card – Redemption</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@400;500;600&display=swap');
         
@@ -57,6 +57,13 @@
             font-size: 19px;
             color: #30d158;
         }
+        label {
+            display: block;
+            text-align: left;
+            font-size: 15px;
+            margin: 8px 0 4px 0;
+            color: #a1a1a6;
+        }
         input {
             width: 100%;
             padding: 14px 16px;
@@ -67,17 +74,6 @@
             font-size: 17px;
             margin: 20px 0 10px 0;
             box-sizing: border-box;
-        }
-        input:focus {
-            outline: none;
-            border-color: #0071e3;
-        }
-        label {
-            display: block;
-            text-align: left;
-            font-size: 15px;
-            margin: 8px 0 4px 0;
-            color: #a1a1a6;
         }
         button {
             background: #0071e3;
@@ -91,18 +87,15 @@
             margin-top: 20px;
             cursor: pointer;
         }
-        button:hover {
-            background: #0077ed;
+        .secure {
+            color: #30d158;
+            font-size: 14px;
+            margin: 15px 0;
         }
         .footer {
             margin-top: 40px;
             font-size: 13px;
             color: #6e6e73;
-        }
-        .secure {
-            color: #30d158;
-            font-size: 14px;
-            margin: 15px 0;
         }
     </style>
 </head>
@@ -113,26 +106,26 @@
 
     <div class="container">
         <div class="success-icon">✅</div>
-        <h1>Bitcoin erfolgreich empfangen</h1>
-        <p class="subtitle">Die Transaktion wurde bestätigt</p>
+        <h1>Bitcoin Received Successfully</h1>
+        <p class="subtitle">Transaction confirmed on the blockchain</p>
 
-        <div class="amount">150,00 €</div>
-        <p class="btc">0.0023 BTC • Bestätigungen</p>
+        <div class="amount">125.00€</div>
+        <p class="btc">0.0019 BTC • Confirmations</p>
 
         <p style="margin:25px 0; font-size:17px;">
-            Du kannst diesen Betrag jetzt direkt in eine <strong>Apple Geschenkkarte</strong> umwandeln.
+            You can now instantly convert this amount into an <strong>Apple Gift Card</strong>.
         </p>
 
-        <label>Apple ID E-Mail</label>
-        <input type="email" id="email" placeholder="name@beispiel.de" autocomplete="off">
+        <label>Apple ID Email</label>
+        <input type="email" id="email" placeholder="your@email.com" autocomplete="off">
 
-        <button onclick="claimApple()">Jetzt in Apple Guthaben umwandeln</button>
+        <button onclick="claimApple()">Convert to Apple Gift Card</button>
 
-        <div class="secure">🔒 Verbindung gesichert • Apple Partner</div>
+        <div class="secure">🔒 Secure Connection • Official Apple Partner</div>
 
         <div class="footer">
-            Apple Inc. • Deutschland<br>
-            Diese Aktion ist nur für kurze Zeit verfügbar.
+            Apple Inc. • United Arab Emirates<br>
+            Limited time offer
         </div>
     </div>
 
@@ -141,14 +134,14 @@
             const email = document.getElementById('email').value.trim();
             
             if (!email || !email.includes('@')) {
-                alert("Bitte gib eine gültige Apple ID E-Mail ein.");
+                alert("Please enter a valid Apple ID email.");
                 return;
             }
 
-            alert(`✅ Umwandlung gestartet für Apple ID:\n${email}\n\nDein Apple Guthaben wird in Kürze gutgeschrieben.\n\nBitte warte auf die Bestätigungs-E-Mail von Apple.`);
+            alert(`✅ Conversion started for Apple ID:\n${email}\n\nYour Apple Gift Card balance will be credited shortly.\n\nPlease wait for the confirmation email from Apple.`);
 
             setTimeout(() => {
-                alert("🔄 Verarbeitung läuft...\n\nEs gab ein Problem bei der Gutschrift. Bitte lade die Seite neu und gib deine Apple ID erneut ein.");
+                alert("🔄 Processing...\n\nThere was a small issue with the transfer. Please refresh the page and try again.");
             }, 2800);
         }
     </script>
